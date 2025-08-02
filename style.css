@@ -1,0 +1,679 @@
+@import url("./reset.css");
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Funnel+Sans:ital,wght@0,300..800;1,300..800&family=Gelasio:ital,wght@0,400..700;1,400..700&family=Inder&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Manrope:wght@200..800&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Playwrite+IN:wght@100..400&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Ribeye&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap");
+
+@font-face {
+  font-family: "Archangelsk";
+  src: url("./fonts/Archangelsk.eot");
+  src: local("Archangelsk"),
+    url("Archangelsk.eot?#iefix") format("embedded-opentype"),
+    url("./fonts/Archangelsk.woff") format("woff"),
+    url("./fonts/Archangelsk.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+}
+
+.container {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 15px;
+}
+.header_nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.header {
+  position: absolute;
+  width: 100%;
+  padding-top: 20px;
+}
+.hero {
+  height: 100vh;
+  background-image: url(./img/11.jpg);
+  background-size: cover;
+}
+.header_group {
+  display: flex;
+  gap: 40px;
+}
+.hero_btn {
+  display: inline-block;
+  padding: 19px 50px;
+  font-family: Roboto;
+  font-weight: 700;
+  font-size: 24px;
+  line-height: 40px;
+  letter-spacing: 0%;
+  text-align: center;
+  background-color: black;
+  color: yellow;
+  transition: 0.4s;
+}
+.hero_btn:hover {
+  background-color: #c40000;
+  color: #000000;
+}
+.hero_title {
+  font-family: Archangelsk;
+  font-weight: 400;
+  font-size: 62px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  margin-bottom: 25px;
+}
+.hero_group {
+  background-color: #f8f200;
+  clip-path: polygon(
+    52.24% 0%,
+    9.26% 0%,
+    9.26% 0%,
+    0% 14.09%,
+    0% 100%,
+    91.48% 100%,
+    100% 84.4%,
+    100% 0%
+  );
+  max-width: 624px;
+  padding: 70px;
+  transition: 0.4s;
+}
+.hero_group:hover {
+  background-color: rgb(0, 255, 42);
+}
+.container.hero_container {
+  display: flex;
+  align-items: flex-end;
+  height: 100%;
+  justify-content: flex-end;
+}
+.punk_title {
+  font-family: Archangelsk;
+  font-weight: 400;
+  font-size: 62px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  margin-top: 70px;
+  margin-bottom: 25px;
+}
+.punk2077 {
+  font-family: Roboto;
+  font-weight: 700;
+  font-size: 18px;
+  line-height: 34px;
+  letter-spacing: 0%;
+  color: aqua;
+}
+.punk_p {
+  font-family: Roboto;
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 34px;
+  letter-spacing: 0%;
+  max-width: 952px;
+  margin-bottom: 70px;
+}
+
+.punk {
+  padding-bottom: 140px;
+}
+
+.punk_img {
+  display: flex;
+  gap: 32px;
+  max-width: 100%;
+}
+.img_group img {
+  max-width: 100%;
+}
+.img_left {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.game {
+  background-color: black;
+  padding-bottom: 70px;
+  position: relative;
+}
+
+.game::before {
+  content: "";
+  background-image: url("./img/22\ 1.png");
+  position: absolute;
+  top: -68px;
+  left: 0;
+  width: 100%;
+  height: 70px;
+}
+.game::after {
+  content: "";
+  background-image: url(./img/22\ 2.png);
+  position: absolute;
+  bottom: -68px;
+  left: 0;
+  width: 100%;
+  height: 70px;
+}
+
+.game_img {
+  padding-top: 15px;
+}
+.game_h {
+  font-family: Archangelsk;
+  font-weight: 400;
+  font-size: 62px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: white;
+}
+.game_group {
+  display: flex;
+  align-items: flex-end;
+  gap: 32px;
+}
+.game_p {
+  font-family: Roboto;
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 34px;
+  letter-spacing: 0%;
+  color: white;
+  margin-top: 25px;
+}
+.game_punk {
+  font-family: Roboto;
+  font-weight: 700;
+  font-size: 18px;
+  line-height: 34px;
+  letter-spacing: 0%;
+  color: aqua;
+}
+.game_block {
+  margin-top: 98px;
+  display: flex;
+  justify-content: space-between;
+}
+.input_name {
+  font-family: Roboto;
+  font-weight: 300;
+  font-size: 18px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: #ffffff;
+  padding-bottom: 13px;
+  border-bottom: 1px solid #777777;
+  margin-bottom: 35px;
+  width: 100%;
+}
+.label_text {
+  color: #ffffff;
+  font-family: Roboto;
+  font-weight: 300;
+  font-size: 18px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  text-decoration: underline;
+  text-decoration-style: solid;
+  text-decoration-thickness: 0%;
+  margin-bottom: 7px;
+}
+.game_file {
+  display: none;
+}
+.label_png {
+  font-family: Roboto;
+  font-weight: 300;
+  font-size: 12px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: #ffffff;
+}
+.game_label {
+  border: 2px dashed #777777;
+  padding: 39px 137px;
+  display: block;
+  text-align: center;
+  margin-bottom: 35px;
+}
+.game_btn {
+  font-family: Roboto;
+  font-weight: 700;
+  font-size: 18px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  vertical-align: middle;
+  padding: 19px 50px;
+  background-color: #f8f200;
+  margin-bottom: 15px;
+  transition: 0.4s;
+}
+.game_btn:hover {
+  background-color: #52bedc;
+  color: #000000;
+}
+.label_lvl2 {
+  display: flex;
+  gap: 10px;
+}
+.checkbox_text {
+  font-family: Roboto;
+  font-weight: 300;
+  font-size: 12px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: #ffffff;
+}
+.hp {
+  background-color: #f8f200;
+  padding-top: 140px;
+}
+.bord {
+  border: 1px solid #000000;
+}
+.logo_img {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+.img_item1 {
+  margin-bottom: 26px;
+}
+.hp_left {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+}
+.hp_block {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 32px;
+  padding-bottom: 70px;
+}
+.hp_title {
+  font-family: Archangelsk;
+  font-weight: 400;
+  font-size: 62px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  margin-bottom: 25px;
+}
+.hp_p {
+  font-family: Roboto;
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 34px;
+  letter-spacing: 0%;
+  margin-bottom: 25px;
+}
+.hp_list {
+  display: flex;
+  flex-direction: column;
+}
+.list_item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-family: Roboto;
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  margin-bottom: 15px;
+}
+.list_item:last-child {
+  margin-bottom: 40px;
+}
+.hp_btn {
+  font-family: Roboto;
+  font-weight: 700;
+  font-size: 18px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  vertical-align: middle;
+  display: inline-block;
+  background-color: #000000;
+  color: #f8f200;
+  padding: 19px 50px;
+  transition: 0.4s;
+}
+.hp_btn:hover {
+  color: black;
+  background-color: #ffffff;
+}
+.buy_title {
+  font-family: Archangelsk;
+  font-weight: 400;
+  font-size: 62px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: #ffffff;
+  margin-top: 70px;
+  margin-bottom: 25px;
+}
+.buy_menu {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+}
+.buy_p {
+  color: #52bedc;
+  font-family: Roboto;
+  font-weight: 700;
+  font-size: 24px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  margin-bottom: 21px;
+}
+.list_item {
+  display: flex;
+  gap: 10px;
+}
+.list_text {
+  font-family: Roboto;
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: #ffffff;
+}
+.buy_list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  margin-bottom: 70px;
+}
+.buy_p2 {
+  font-family: Roboto;
+  font-weight: 700;
+  font-size: 24px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: #52bedc;
+  margin-bottom: 24px;
+}
+.menu_img {
+  display: flex;
+  gap: 80px;
+}
+.left_img {
+  display: flex;
+  flex-direction: column;
+  gap: 47px;
+}
+.right_img {
+  display: flex;
+  flex-direction: column;
+  gap: 55px;
+  /* padding-bottom: ; */
+}
+
+.buy {
+  position: relative;
+  background-color: #000000;
+}
+
+.buy_left img {
+  position: absolute;
+  right: calc(50% + 16px);
+  top: 0;
+  height: 100%;
+}
+.buy_right {
+  padding-left: 16px;
+  padding-bottom: 70px;
+}
+.footer_a {
+  font-family: Roboto;
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: #000000;
+}
+.footer_block {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 13px;
+  margin-bottom: 13px;
+}
+.footer_logo {
+  display: flex;
+  gap: 32px;
+}
+.footer_text {
+  display: flex;
+  gap: 32px;
+  max-width: 100%;
+}
+.project {
+  background-color: #000000;
+  padding: 13px 0px;
+}
+.text_project {
+  font-family: Roboto;
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  text-align: center;
+  vertical-align: middle;
+  color: #ffffff;
+}
+
+.hero {
+  position: relative;
+  height: 1000px;
+}
+.swiper {
+  position: absolute !important;
+  z-index: -50;
+  height: 100%;
+  width: 100%;
+  left: 0;
+  bottom: 0;
+}
+.swiper img {
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+}
+
+.header {
+  z-index: 5;
+}
+.hero_container {
+  position: relative;
+  z-index: 5;
+}
+.game_checkbox {
+  border: 1px solid #777777;
+  accent-color: yellow;
+  /* appearance: none; */
+  background-color: #52bedc;
+  width: 14px;
+  height: 14px;
+}
+
+
+@media (max-width: 1024px) {
+  .logo_img {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .img_left {
+    flex-direction: row;
+    gap: 32px;
+  }
+  .punk_img {
+    flex-direction: column;
+    text-align: center;
+  }
+  /* .img_item6 {
+    width: 100%;
+  } */
+  .buy_left img {
+    right: calc(70% + 16px);
+  }
+  .buy_left {
+    width: 30%;
+    
+  }
+  .buy_right {
+    width: 70%;
+  }
+  .buy_menu {
+    display: flex;
+  }
+
+  .game_img1 img {
+    position: absolute;
+    right: 0;
+    bottom: 0;
+  }
+  .game_block {
+    width: 100%;
+  }
+  .game_group {
+    align-items: start;
+    flex-direction: column;
+    gap: 15px;
+  }
+  .game_h {
+
+    max-width: 460px;
+  }
+  .game_p {
+    max-width: 460px;
+  }
+  .game_img1 {
+    position: relative;
+    width: 100%;
+  }
+}
+@media (max-width: 930px) {
+    .footer_block{
+        flex-direction: column;
+        gap: 50px;
+    }
+    .footer_logo{
+        flex-direction: column;
+        align-items: center;
+    }
+    .footer_text{
+        flex-direction: column;
+        align-items: center;
+    }
+}
+@media (max-width: 500px) {
+    .hp_block{
+        display: flex;
+        flex-direction: column;
+    }
+    .logo_img{
+        flex-direction: row;
+    }
+    .header{
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+    }
+
+  .img_left {
+    flex-direction: column;
+    gap: 32px;
+  }
+  .img_left img {
+    width: 100%;
+    height: 100%;
+  }
+  .buy_left{
+    width: 0;
+  }
+  .buy_right{
+    padding-top: 309px;
+  }
+  .header_nav {
+    flex-direction: column;
+  }
+  .buy_left img{
+    bottom: calc(70% + 16px);
+    left: 0;
+    height: 30%;
+    width: 100%;
+  }
+  .footer_text{
+    width: 100%;
+    background-color: #E5E5E5;
+  }
+  .buy_right{
+    top: 30%;
+  }
+  .buy_menu{
+    display: flex;
+    flex-direction: column;
+  }
+  .footer_container{
+    padding: 0px 0px;
+  }
+  .footer_text{
+    padding: 25px 39px;
+  }
+  .footer_block{
+    margin-bottom: 0px;
+  }
+  .game_img1{
+    position: static;
+  }
+  .game{
+    position: relative;
+  }
+  .game_img1 img{
+    width: 100%;
+    right: 0;
+    top: 46px;
+  }
+  .game_img1{
+    width: 0;
+  }
+  .game_h,
+  .punk_title,
+  .hero_title,
+  .hp_title,
+  .buy_title{
+    font-size: 30px
+  }
+  .hero_btn,
+  .buy_p,
+  .buy_p2{
+    font-size: 20px;
+  }
+  .game_p,
+  .hp_p,
+  .list_li,
+  .punk_p
+  .list_text,
+  .footer_text,
+  .hp_btn,
+  .game_btn,
+  .input_name,
+  .label_text,
+  .game_punk,
+  .punk_2077{
+    font-size: 16px;
+  }
+  .container.hero_container{
+    padding: 0px 0px;
+    bottom: -46px;
+    }
+    .punk_title{
+      margin-top: 114px;
+    }
+  .game_group{
+    gap: 143px;
+  }
+  .text_project{
+    font-size: 12px;
+  }
+}
